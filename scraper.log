@@ -1,0 +1,10 @@
+2026-01-19 16:35:15,686 - WARNING -  * Debugger is active!
+2026-01-19 16:35:15,693 - INFO -  * Debugger PIN: 377-285-774
+2026-01-19 16:35:31,398 - INFO - Starting final robust content scrape for URL: https://3asafeer.com/ar/read/4/كتاب-الأضداد
+2026-01-19 16:35:31,549 - INFO - 127.0.0.1 - - [19/Jan/2026 16:35:31] "GET /api/book_content?url=https://3asafeer.com/ar/read/4/كتاب-الأضداد HTTP/1.1" 200 -
+2026-01-19 16:39:20,467 - INFO - 127.0.0.1 - - [19/Jan/2026 16:39:20] "GET /api/books?level=Beginner HTTP/1.1" 200 -
+2026-01-19 16:40:20,600 - INFO - Starting final robust content scrape for URL: https://3asafeer.com/ar/read/4/كتاب-الأضداد
+2026-01-19 16:40:20,746 - INFO - 127.0.0.1 - - [19/Jan/2026 16:40:20] "GET /api/book_content?url=https://3asafeer.com/ar/read/4/كتاب-الأضداد HTTP/1.1" 200 -
+2026-01-19 16:41:30,985 - INFO - 127.0.0.1 - - [19/Jan/2026 16:41:30] "GET /api/books?level=Beginner HTTP/1.1" 200 -
+2026-01-19 16:46:56,981 - INFO - Starting final robust content scrape for URL: https://3asafeer.com/ar/read/1002//u0623/u064a/u0646-/u062c/u0647/u0627/u0632/u064a-/u0627/u0644/u0644/u0648/u062d/u064a#maincontent
+2026-01-19 16:46:57,091 - INFO - 127.0.0.1 - - [19/Jan/2026 16:46:57] "GET /api/book_content?url=https://3asafeer.com/ar/read/1002//u0623/u064a/u0646-/u062c/u0647/u0627/u0632/u064a-/u0627/u0644/u0644/u0648/u062d/u064a%23maincontent HTTP/1.1" 200 -
